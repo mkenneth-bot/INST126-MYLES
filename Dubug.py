@@ -42,7 +42,7 @@ print(newdict)
 
 # %%
 # test your function again
-dict2 = create_dictionary('oranges', 10)
+dict2 = create_dictionary('grapes', 10)
 
 print(dict2)
 
